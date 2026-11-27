@@ -72,6 +72,13 @@ Bonus: B1 Dreaming, B2 Echo, B3 Mirror, B4 Forge, B5 Sanctuary, B6 Twin, B7 Orac
 Wrap the FastAPI backend + frontend in Tauri or Electron. The backend is a
 standard ASGI app; spawn it as a sidecar process on app start.
 
+## 💚 Support
+
+Companion is free and open source. If it helps you, consider supporting:
+
+- **GitHub Sponsors**: [github.com/sponsors/malhadilarts](https://github.com/sponsors/malhadilarts)
+- **Ko-fi**: [ko-fi.com/malhadilarts](https://ko-fi.com/malhadilarts)
+
 ## Caveats (honest)
 - **Identity is local-only.** Signatures use HMAC-SHA256 with a local key. There is no asymmetric crypto (Ed25519/RSA) without extra dependencies, so identities are *not* publicly verifiable. Treat as a local label, not a CA.
 - **Vault is obfuscation, not a secret store.** Keys are XOR+PBKDF2 protected at rest. For real security, swap in OS keyring (`keyring` package).
